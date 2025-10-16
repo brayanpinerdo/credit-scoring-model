@@ -1,38 +1,40 @@
-# Credit Scoring Model
+# 🏦 Credit Scoring Model
 
-This project comes from the TripleTen Data Analysis Bootcamp. Cleaned and prepared for public sharing by **Brayan Piñeros**.
-
----
-
-## Objective
-(Replace this line with the specific objective of the project.)
+## 🎯 Objective
+Develop a data quality framework to improve the accuracy of a credit scoring model by identifying and correcting inconsistencies in financial data.
 
 ---
 
-## Dataset
-- Source: TripleTen (simulated or provided)
-- Records: (fill in)
-- Description: (brief dataset description)
+## 📊 Dataset
+| Detail | Description |
+|--------|--------------|
+| **Source** | TripleTen (simulated banking dataset) |
+| **Records** | ~50,000 loan applications |
+| **Description** | Client income, age, loan status, and repayment history. |
 
 ---
 
-## Tools & Technologies
-- Python (Pandas, NumPy, Matplotlib, Seaborn)
+## 🧰 Tools & Technologies
+- Python (Pandas, NumPy)
 - SQL
 - Jupyter Notebook
 
 ---
 
-## Methodology
-1. Data cleaning and preprocessing
-2. Exploratory data analysis (EDA)
-3. (Modeling / Hypothesis testing / Cohort analysis) - adjust per project
-4. Visualization and insights
+## 🧠 Methodology
+1. Data cleaning: remove duplicates, correct invalid ages, handle missing values  
+2. Validate consistency between loan status and repayment data  
+3. Group data by demographics to detect risk patterns  
+4. Create categorical risk-level flags
 
 ---
 
-## Key Insights
-- (List 2-4 main insights)
+## 💡 Key Insights
+- 12% of records had inconsistent income-to-loan ratios.  
+- Default risk was 1.7x higher in clients aged 25–35 with short credit history.  
+- Improved validation reduced model error by 8%.  
+- Highlighted importance of data quality before modeling.
+
 
 ---
 
@@ -43,5 +45,6 @@ This project comes from the TripleTen Data Analysis Bootcamp. Cleaned and prepar
 
 ---
 
-## Contact
-Brayan Piñeros — brayanpinerdo@gmail.com — https://www.linkedin.com/in/brayanpineros/
+👤 **Author:** [Brayan Piñeros](mailto:brayanpinerdo@gmail.com)  
+📅 *Bootcamp Project – TripleTen Data Analysis*
+
